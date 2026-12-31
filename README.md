@@ -79,3 +79,13 @@ I am a professional Flutter Developer with 7+ years of experience specializing i
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jemishavasoya&layout=compact&theme=dark&bg_color=1c1917&title_color=0891b2&hide_border=true&v=1" alt="Top Languages" />
   </a>
 </p>
+
+---
+
+## Android Apps & Companion Websites
+
+- **PURE: Simple HD Video Player** — [Website](https://pureapp.vercel.app/) | [Google Play](https://play.google.com/store/apps/details?id=com.video.player.videoplayer.pure.pure)
+- **OneTap AI: Photo Prompts** — [Website](https://onetapaiiamges.vercel.app/) | [Google Play](https://play.google.com/store/apps/details?id=ai.video.art.generator.image.maker.video)
+- **Map Cheats & Guide for GTA 6** *(Unofficial offline companion)* — [Website](https://gta-6-pink.vercel.app/)
+- **FF Vault** *(Unofficial fan reference)* — [Website](https://ffvault-five.vercel.app/) | [Google Play](https://play.google.com/store/apps/details?id=com.ffvault.fff.skins.emotes.guide)
+- **SensiKit** *(Unofficial utility)* — [Website](https://sensikit.vercel.app/) | [Google Play](https://play.google.com/store/apps/details?id=com.sensikit.ff.sensi.dpi.calc)
